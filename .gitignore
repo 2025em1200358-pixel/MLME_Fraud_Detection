@@ -1,0 +1,20 @@
+# Dataset files
+data/*.csv
+!data/.gitkeep
+
+# Python environments
+.venv/
+venv/
+env/
+env_ann/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log

@@ -1,0 +1,110 @@
+{
+  "shape": [
+    284807,
+    31
+  ],
+  "missing_values_total": 0,
+  "duplicate_diagnostics": {
+    "duplicate_rows_after_first_occurrence": 1081,
+    "rows_in_duplicate_groups_including_first": 1854,
+    "duplicate_feature_groups": 773,
+    "feature_groups_with_conflicting_labels": 0
+  },
+  "class_counts": {
+    "0": 284315,
+    "1": 492
+  },
+  "class_percentages": {
+    "0": 99.82725143693798,
+    "1": 0.1727485630620034
+  },
+  "time_sorted_in_input": true,
+  "time_min": 0.0,
+  "time_max": 172792.0,
+  "amount_by_class": {
+    "count": {
+      "0": 284315.0,
+      "1": 492.0
+    },
+    "mean": {
+      "0": 88.291,
+      "1": 122.2113
+    },
+    "std": {
+      "0": 250.1051,
+      "1": 256.6833
+    },
+    "min": {
+      "0": 0.0,
+      "1": 0.0
+    },
+    "25%": {
+      "0": 5.65,
+      "1": 1.0
+    },
+    "50%": {
+      "0": 22.0,
+      "1": 9.25
+    },
+    "75%": {
+      "0": 77.05,
+      "1": 105.89
+    },
+    "max": {
+      "0": 25691.16,
+      "1": 2125.87
+    }
+  },
+  "fraud_by_time_decile": [
+    {
+      "time_decile": "(-0.001, 35027.0]",
+      "count": 28482,
+      "sum": 93
+    },
+    {
+      "time_decile": "(35027.0, 47694.2]",
+      "count": 28480,
+      "sum": 64
+    },
+    {
+      "time_decile": "(47694.2, 60776.0]",
+      "count": 28483,
+      "sum": 47
+    },
+    {
+      "time_decile": "(60776.0, 73261.4]",
+      "count": 28478,
+      "sum": 37
+    },
+    {
+      "time_decile": "(73261.4, 84692.0]",
+      "count": 28481,
+      "sum": 28
+    },
+    {
+      "time_decile": "(84692.0, 120396.0]",
+      "count": 28484,
+      "sum": 91
+    },
+    {
+      "time_decile": "(120396.0, 132929.0]",
+      "count": 28480,
+      "sum": 24
+    },
+    {
+      "time_decile": "(132929.0, 145247.8]",
+      "count": 28477,
+      "sum": 33
+    },
+    {
+      "time_decile": "(145247.8, 157640.4]",
+      "count": 28481,
+      "sum": 53
+    },
+    {
+      "time_decile": "(157640.4, 172792.0]",
+      "count": 28481,
+      "sum": 22
+    }
+  ]
+}

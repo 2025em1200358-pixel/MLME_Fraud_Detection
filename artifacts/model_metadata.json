@@ -1,0 +1,98 @@
+{
+  "selected_model": "random_forest",
+  "threshold": 0.3197176548513398,
+  "features": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "target": "Class",
+  "split_proportions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_rows": {
+    "train": 199364,
+    "validation": 42719,
+    "test": 42724
+  },
+  "split_fraud_counts": {
+    "train": 384,
+    "validation": 56,
+    "test": 52
+  },
+  "duplicate_policy": "Exact duplicates retained pending provenance review.",
+  "duplicate_diagnostics": {
+    "duplicate_rows_after_first_occurrence": 1081,
+    "rows_in_duplicate_groups_including_first": 1854,
+    "duplicate_feature_groups": 773,
+    "feature_groups_with_conflicting_labels": 0
+  },
+  "validation_results": {
+    "dummy_most_frequent": {
+      "threshold": 0.5,
+      "average_precision_pr_auc": 0.0013108921088976803,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "predicted_fraud_count": 0,
+      "actual_fraud_count": 56
+    },
+    "logistic_regression": {
+      "threshold": 0.9999945151061101,
+      "average_precision_pr_auc": 0.8401374947781245,
+      "precision": 0.9148936170212766,
+      "recall": 0.7678571428571429,
+      "f1": 0.8349514563106796,
+      "predicted_fraud_count": 47,
+      "actual_fraud_count": 56
+    },
+    "random_forest": {
+      "threshold": 0.3197176548513398,
+      "average_precision_pr_auc": 0.8628970011832333,
+      "precision": 1.0,
+      "recall": 0.7857142857142857,
+      "f1": 0.88,
+      "predicted_fraud_count": 44,
+      "actual_fraud_count": 56
+    }
+  },
+  "test_results": {
+    "threshold": 0.3197176548513398,
+    "average_precision_pr_auc": 0.7742185498223373,
+    "precision": 0.8863636363636364,
+    "recall": 0.75,
+    "f1": 0.8125,
+    "predicted_fraud_count": 44,
+    "actual_fraud_count": 52
+  },
+  "note": "Test metrics are final holdout estimates; threshold/model selection used validation only."
+}
