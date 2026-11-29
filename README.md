@@ -134,3 +134,38 @@ MLME_Fraud_Detection/
 9. Public Git repository link and reproducible setup/run instructions.
 
 **Do not invent benchmark results or model scores in the report.** Run the scripts and use the generated outputs from your machine.
+
+## 10. Assignment reports
+
+The complete assignment report is available in both formats:
+
+- [Download PDF Report](reports/Financial_Transaction_Fraud_Detection_Assignment_Report.pdf)
+
+## 11. Dataset download
+
+Download the European Credit Card Fraud Detection dataset from:
+
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+After downloading, extract `creditcard.csv` and place it inside the project's `data/` directory.
+
+Expected location:
+
+`data/creditcard.csv`
+
+The dataset is excluded from this Git repository because of its large file size.
+
+## 12. Final model performance
+
+Selected model: Random Forest
+
+| Metric | Test result |
+|---|---:|
+| PR-AUC | 0.7742 |
+| Precision | 0.8864 |
+| Recall | 0.7500 |
+| F1-score | 0.8125 |
+| Decision threshold | 0.3197 |
+
+The model was evaluated on an untouched chronological test partition.
+
